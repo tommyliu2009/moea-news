@@ -4,16 +4,21 @@
 
 - 網址：https://web8.subsidyking.tw/
 - 主題：經濟部與所屬機關新聞
-- 更新：2026-11-28（每日自動更新）
+- 更新：2026-11-29（每日自動更新）
 - 資料來源：各機關官方網站與媒體原文，每則附原始出處連結
 - 維護：仁禾管理顧問
 
 ## 最新內容
+- 2026-11-28 平穩物價 照顧民生 中油汽、柴油吸收5.5元及5.3元 11/30-12/6汽、柴油價格維持不調整：https://www.cpc.com.tw/News_Content.aspx?n=28&s=113034
 - 2026-11-27 產業服務電子報第 524 期：https://www.ida.gov.tw/ctlr?PRO=epaper.rwdEpaperView&id=7291
 - 2026-11-27 委託服務計畫採公開評選或審查之採購作業流程補充說明：https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9295&s=12944&sms=9191
 - 2026-11-27 確保選舉供電穩定台電動員超過3000人全力戒備：https://www.taipower.com.tw/2289/2323/2324/71172/normalPost
 - 2026-11-27 扣動旋件韌性升級推動計畫| 招標公告：https://www.ida.gov.tw/ctlr?PRO=bid.BidView&id=17263&lang=0
 - 2026-11-27 「度量衡規費收費標準」英譯徵詢意見。：https://www.bsmi.gov.tw/wSite/fp?xItem=130808&ctNode=8322&mp=1
+- 2026-11-27 ▍臺灣抱走 16 件年度大獎！2026 金點設計獎揭曉：https://www.ida.gov.tw/ctlr?PRO=news.NewsView&type=Insights&id=43459
+- 2026-11-27 確保電子式馬桶(便)座舒適安全 選購及使用注意事項：https://www.bsmi.gov.tw/wSite/ct?ctNode=3596&xItem=125152
+- 2026-11-27 恭賀南水分署劉俊杰簡任正工程司，榮獲「115年經濟部模範公務人員」殊榮！：https://www.wra.gov.tw/wrasb/News_Content.aspx?n=31499&s=302869
+- 2026-11-27 2026金點設計獎揭曉！29件年度大獎台灣囊括16件 華碩、中華汽車、春池玻璃與高雄車站脫穎而出：https://www.ida.gov.tw/ctlr?PRO=news.NewsView&id=43457
 - 2026-11-26 美國301結構性產能過剩調查 台灣列最低稅率級別 經濟部：協助產業爭取公平立足點，維持產業競爭力：https://www.ida.gov.tw/ctlr?PRO=news.NewsView&id=43455
 - 2026-11-26 營業秘密刑事案件-智慧財產及商業法院111年度刑智上重訴字第2號刑事判決(1140831)：https://www.tipo.gov.tw/tw/tradesecrets/883-102868.html
 - 2026-11-26 臺灣製產品品級優化暨推廣計畫：https://www.ida.gov.tw/ctlr?PRO=project.ProjectView&id=1996
@@ -21,6 +26,7 @@
 - 2026-11-26 能源管理學院- 掌握綠色競爭力！經濟部「永續發展專區」網站全新上線，歡迎各界踴躍點閱：https://ea02.moeaea.gov.tw/e0801/mooc/energy/news/info_content.php?type=3&id=1399
 - 2026-11-26 標準局與消保處共同公布市售「按壓玩具（捏捏樂）」商品檢測結果：https://www.bsmi.gov.tw/wSite/ct?xItem=130264&ctNode=8321&mp=1
 - 2026-11-26 115年度「在地就近計程車計費表行走檢定服務」：https://www.bsmi.gov.tw/bsmiGIP/wSite/ct?xItem=129083&ctNode=9885&mp=58
+- 2026-11-26 「永續材料國際線上研討媒合會」報名開跑囉！：https://findit.sme.gov.tw/tw/Activity/Details/2366
 - 2026-11-25 台灣中油榮獲2026台灣企業永續獎(TCSA)4項大獎 深耕ESG作為 邁向永續經營：https://www.cpc.com.tw/News_Content.aspx?n=28&s=113033
 - 2026-11-25 智耕雲-智慧生產解決方案｜N世代學苑NexTech Academy：https://startup.sme.gov.tw/ntacademy/detail_fast_tool?id=98
 - 2026-11-25 Supr.Link 縮網址服務｜N世代學苑NexTech Academy：https://startup.sme.gov.tw/ntacademy/detail_fast_tool?id=84
@@ -28,12 +34,6 @@
 - 2026-11-25 台電獲2026台灣企業永續獎3大獎永續報告八度奪最高榮譽白金獎：https://www.taipower.com.tw/2289/2323/2324/71145/normalPost
 - 2026-11-25 2025 臺灣新創生態系報告：大小共創開啟新章：https://findit.sme.gov.tw/tw/Res/2757
 - 2026-11-25 公告本署116年「IDDI設計驅動產業創新補助」之補助資格條件及補助科目範圍。：https://www.ida.gov.tw/ctlr?PRO=news.NewsView&id=43453&type=eBulletin
-- 2026-11-25 ▍雙邊貿易巨幅成長！新南向產業合作10週年交出亮眼成績單：https://www.ida.gov.tw/ctlr?PRO=news.NewsView&type=Insights&id=43452
-- 2026-11-25 臺中市政府政風處製作之「陽光城市手牽手，綠能透明齊步走」動畫影片：https://tainan.bsmi.gov.tw/wSite/ct?xItem=129608&ctNode=8105&mp=8
-- 2026-11-25 【公開招標】永康、新市及新營所轄區委外抄表：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261125&fn=TIQ-1-71170545.xml
-- 2026-11-25 【公開招標】玉里服務所防颱百葉窗採購暨安裝案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261125&fn=TIQ-1-71170630.xml
-- 2026-11-25 【公開招標】基隆化驗中心「電量法卡氏水分測試儀」一台：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261125&fn=TIQ-1-71170951.xml
-- 2026-11-25 【公開招標】智慧型定位器、用具包等15項：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261125&fn=TIQ-1-71172203.xml
 
 ## 相關網站
 - 補助王：https://www.subsidyking.tw/
