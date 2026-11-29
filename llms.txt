@@ -4,7 +4,7 @@
 
 - 網址：https://web8.subsidyking.tw/
 - 主題：經濟部與所屬機關新聞
-- 更新：2026-11-29（每日自動更新）
+- 更新：2026-11-30（每日自動更新）
 - 資料來源：各機關官方網站與媒體原文，每則附原始出處連結
 - 維護：仁禾管理顧問
 
@@ -19,21 +19,21 @@
 - 2026-11-27 確保電子式馬桶(便)座舒適安全 選購及使用注意事項：https://www.bsmi.gov.tw/wSite/ct?ctNode=3596&xItem=125152
 - 2026-11-27 恭賀南水分署劉俊杰簡任正工程司，榮獲「115年經濟部模範公務人員」殊榮！：https://www.wra.gov.tw/wrasb/News_Content.aspx?n=31499&s=302869
 - 2026-11-27 2026金點設計獎揭曉！29件年度大獎台灣囊括16件 華碩、中華汽車、春池玻璃與高雄車站脫穎而出：https://www.ida.gov.tw/ctlr?PRO=news.NewsView&id=43457
-- 2026-11-26 美國301結構性產能過剩調查 台灣列最低稅率級別 經濟部：協助產業爭取公平立足點，維持產業競爭力：https://www.ida.gov.tw/ctlr?PRO=news.NewsView&id=43455
-- 2026-11-26 營業秘密刑事案件-智慧財產及商業法院111年度刑智上重訴字第2號刑事判決(1140831)：https://www.tipo.gov.tw/tw/tradesecrets/883-102868.html
-- 2026-11-26 臺灣製產品品級優化暨推廣計畫：https://www.ida.gov.tw/ctlr?PRO=project.ProjectView&id=1996
-- 2026-11-26 營業秘密刑事案件-臺灣桃園地方法院111年度智重訴字第7號刑事判決(1150119)：https://www.tipo.gov.tw/tw/tradesecrets/883-102869.html
-- 2026-11-26 能源管理學院- 掌握綠色競爭力！經濟部「永續發展專區」網站全新上線，歡迎各界踴躍點閱：https://ea02.moeaea.gov.tw/e0801/mooc/energy/news/info_content.php?type=3&id=1399
-- 2026-11-26 標準局與消保處共同公布市售「按壓玩具（捏捏樂）」商品檢測結果：https://www.bsmi.gov.tw/wSite/ct?xItem=130264&ctNode=8321&mp=1
-- 2026-11-26 115年度「在地就近計程車計費表行走檢定服務」：https://www.bsmi.gov.tw/bsmiGIP/wSite/ct?xItem=129083&ctNode=9885&mp=58
-- 2026-11-26 「永續材料國際線上研討媒合會」報名開跑囉！：https://findit.sme.gov.tw/tw/Activity/Details/2366
-- 2026-11-25 台灣中油榮獲2026台灣企業永續獎(TCSA)4項大獎 深耕ESG作為 邁向永續經營：https://www.cpc.com.tw/News_Content.aspx?n=28&s=113033
-- 2026-11-25 智耕雲-智慧生產解決方案｜N世代學苑NexTech Academy：https://startup.sme.gov.tw/ntacademy/detail_fast_tool?id=98
-- 2026-11-25 Supr.Link 縮網址服務｜N世代學苑NexTech Academy：https://startup.sme.gov.tw/ntacademy/detail_fast_tool?id=84
-- 2026-11-25 2026產業淨零成果發表登場 389廠取得碳費優惠資格、產創條例投抵力挺AI減碳：https://www.ida.gov.tw/ctlr?PRO=news.NewsView&id=43454
-- 2026-11-25 台電獲2026台灣企業永續獎3大獎永續報告八度奪最高榮譽白金獎：https://www.taipower.com.tw/2289/2323/2324/71145/normalPost
-- 2026-11-25 2025 臺灣新創生態系報告：大小共創開啟新章：https://findit.sme.gov.tw/tw/Res/2757
-- 2026-11-25 公告本署116年「IDDI設計驅動產業創新補助」之補助資格條件及補助科目範圍。：https://www.ida.gov.tw/ctlr?PRO=news.NewsView&id=43453&type=eBulletin
+- 2026-11-27 【生成式AI財務諮詢工具介紹】 LINE@虛擬財務長：https://findit.sme.gov.tw/tw/Res/2454
+- 2026-11-27 【新創885園地】新創估值怎麼算才合理？5種方法、7大因素與募資試算：https://findit.sme.gov.tw/tw/Res/2719
+- 2026-11-27 WTO TBT查詢單位：https://www.bsmi.gov.tw/wSite/ct?ctNode=9267&xItem=103395
+- 2026-11-27 預告修正草案「應施檢驗電源供應設備類之二次鋰行動電源等商品之相關檢驗規定」：https://www.bsmi.gov.tw/wSite/ct?xItem=128032&ctNode=8158&mp=5
+- 2026-11-27 【決標】核三廠EB冷卻系統管路及設備更新：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261127&fn=BDM-1-71344246.xml
+- 2026-11-27 【決標】大一二機CCI LPTBV閥組件一批：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261127&fn=BDM-1-71344414.xml
+- 2026-11-27 【決標】116年度貓羅溪河段緊急搶險(修)工程(開口契約)：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261127&fn=BDM-1-71344513.xml
+- 2026-11-27 【決標】115年度新店溪上游(石碇、坪林、雙溪區)治理工程(CCO)：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261127&fn=BDM-1-71344526.xml
+- 2026-11-27 【決標】台中廠港外擴建計畫可行性及環評工作( 第四次契約變更)：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261127&fn=BDM-1-71344544.xml
+- 2026-11-27 【決標】音叉型液位開關 一批：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261127&fn=BDM-1-71344583.xml
+- 2026-11-27 【決標】「116年台電月刊編輯發行服務」採購案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261127&fn=BDM-1-71344658.xml
+- 2026-11-27 【決標】115年度服務所保全服務工作續約：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261127&fn=BDM-1-71344687.xml
+- 2026-11-27 【決標】115-117年金門工區住宿房屋租賃：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261127&fn=BDM-1-71344716.xml
+- 2026-11-27 【決標】北港溪崩山堤段整建工程變更：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261127&fn=BDM-1-71344719.xml
+- 2026-11-27 【決標】頂空油樣填充器維修1式：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261127&fn=BDM-1-71344739.xml
 
 ## 相關網站
 - 補助王：https://www.subsidyking.tw/
