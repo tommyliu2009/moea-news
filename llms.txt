@@ -4,36 +4,36 @@
 
 - 網址：https://web8.subsidyking.tw/
 - 主題：經濟部與所屬機關新聞
-- 更新：2026-12-01（每日自動更新）
+- 更新：2026-12-02（每日自動更新）
 - 資料來源：各機關官方網站與媒體原文，每則附原始出處連結
 - 維護：仁禾管理顧問
 
 ## 最新內容
-- 2026-11-30 即時說明-用戶設備故障致新竹市多地瞬跳 台電供電正常：https://www.taipower.com.tw/2289/2323/2332/71208/normalPost
-- 2026-11-30 [Podcast] 世界電力新聞週報第226集-南鹽光儲微電網規劃：https://www.taipower.com.tw/2289/2512/2515/2521/71205/
-- 2026-11-30 【通知】召開觀塘工業區（港）生態保育執行委員會第32次會議：https://www.cpc.com.tw/News_Content.aspx?n=2964&s=113037
-- 2026-11-30 開源應用交流會｜AI 與開源競爭力－從在地技術走向全球生態：https://findit.sme.gov.tw/tw/Activity/Details/2369
-- 2026-11-30 兒童新樂園變身節能大舞台！小劇場創作決賽圓滿成功 從關燈到選一級家電～能源署攜手親子邁向 2050 淨零排放：https://ea02.moeaea.gov.tw/e0801/mooc/energy/news/info_content.php?type=3&id=1401
-- 2026-11-30 BE Health Ventures 2027 PoS Program｜寵物醫材加速器：https://findit.sme.gov.tw/tw/Activity/Details/2368
-- 2026-11-30 BE Health Ventures 2027 PoC Program ｜臨床驗證計畫：https://findit.sme.gov.tw/tw/Activity/Details/2367
-- 2026-11-30 【新創園地專欄】2026年創業生態系列 — 臺北篇：https://findit.sme.gov.tw/tw/Res/2756
-- 2026-11-30 標準檢驗局舉辦「商品免驗辦法修正重點業者說明會」，歡迎踴躍報名！：https://www.bsmi.gov.tw/wSite/ct?xItem=130844&ctNode=8324&mp=1
-- 2026-11-30 【決標】116年度土城產業園區一般事業廢棄物委託清理工作：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=BDM-1-71345755.xml
-- 2026-11-30 【決標】116年彰濱服務中心大樓、線西服務大樓及線西污水廠設施維護及環境清潔勞務外包：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=BDM-1-71345843.xml
-- 2026-11-30 【決標】2026年查德礦區奧瑞油田餐飲與後勤服務案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=BDM-1-71345859.xml
-- 2026-11-30 【決標】請求上勛企業有限公司與大韓公司就「161kV中港~彰一線更換(TACCSR)耐熱導線工程」損害賠償民事訴訟案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=BDM-1-71345877.xml
-- 2026-11-30 【決標】台東區營業處115年變電試驗儀器乙批：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=BDM-1-71345881.xml
-- 2026-11-30 【決標】116年度清潔維護類勞務性工作：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=BDM-1-71345884.xml
-- 2026-11-30 【決標】不鏽鋼管路配件一批7項：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=BDM-1-71345887.xml
-- 2026-11-30 【決標】115年度烏溪乾峰橋下游右岸歲修工程：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=BDM-1-71345951.xml
-- 2026-11-30 【決標】116年雲維B7配電設備油漆工作：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=BDM-1-71345957.xml
-- 2026-11-30 【決標】114年度廠本部、立霧及碧海等機組建築物維修工作第1次契約變更書：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=BDM-1-71345959.xml
-- 2026-11-30 【決標】明潭發電廠115年度40歲以上員工一般健康檢查：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=BDM-1-71345964.xml
-- 2026-11-30 【決標】161kV仁武~雄積二線#2鐵塔一座：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=BDM-1-71346017.xml
-- 2026-11-30 【決標】116年度什項及房屋電氣設備維修工作：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=BDM-1-71346021.xml
-- 2026-11-30 【決標】116年度鯉魚潭水庫環境改善工程設計及監造委託服務：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=BDM-1-71346022.xml
-- 2026-11-30 【決標】116年度環境清潔維護類勞務性工作(大林工區)：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=BDM-1-71346025.xml
-- 2026-11-30 【決標】115年澎湖地區短期油品海運勞務工作：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=BDM-1-71346031.xml
+- 2026-12-01 115年12月份液化石油氣價格不調整：https://www.cpc.com.tw/News_Content.aspx?n=28&sms=8920&s=113038
+- 2026-12-01 最高400萬元實證輔導資源，讓新創解決方案走進產業：https://findit.sme.gov.tw/tw/Activity/Details/2370
+- 2026-12-01 【決標】115年度變壓器及配電設備檢修工作：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261201&fn=BDM-1-71346982.xml
+- 2026-12-01 【決標】116年乙工區配電線路樹木修剪維護工作：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261201&fn=BDM-1-71347014.xml
+- 2026-12-01 【決標】祥喜一加壓站用地租用案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261201&fn=BDM-1-71347087.xml
+- 2026-12-01 【決標】113年美濃所(南轄區)管線單價工程 (開口合約) 【新增項目】(CCO，變更設計，追加)：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261201&fn=BDM-1-71347092.xml
+- 2026-12-01 【決標】屏東縣瑪家鄉三和村美園等供水延管工程第一次變更設計(新增工項)：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261201&fn=BDM-1-71347108.xml
+- 2026-12-01 【決標】「模組化智慧型電表」壹批：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261201&fn=BDM-1-71347152.xml
+- 2026-12-01 【決標】115-117年二號機管路清管作業：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261201&fn=BDM-1-71347181.xml
+- 2026-12-01 【決標】大林廠重油媒裂工場CO爐爐管等組配件(採購帶安裝)-第2次契約變更：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261201&fn=BDM-1-71347187.xml
+- 2026-12-01 【決標】116年度八掌溪水系水門維護操作管理工作：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261201&fn=BDM-1-71347191.xml
+- 2026-12-01 【決標】116年度曾文溪水門維護操作管理工作：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261201&fn=BDM-1-71347195.xml
+- 2026-12-01 【決標】鑽探工程處鑽井設備整理、保養勞務工作-2：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261201&fn=BDM-1-71347197.xml
+- 2026-12-01 【決標】拉桿式伸縮接頭(DI製)等一批(不含安裝試車)：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261201&fn=BDM-1-71347204.xml
+- 2026-12-01 【決標】氫氣工場用閥件：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261201&fn=BDM-1-71347209.xml
+- 2026-12-01 【決標】經濟部116年度環境清潔勞務外包：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261201&fn=BDM-1-71347219.xml
+- 2026-12-01 【決標】115年石弄場委外操作承攬(第1次後續擴充)：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261201&fn=BDM-1-71347291.xml
+- 2026-12-01 【決標】116年市區工區配電線路改善及設備更換工作：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261201&fn=BDM-1-71347311.xml
+- 2026-12-01 【決標】115年林口電廠大修期間工作人員出差住宿採購壹式：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261201&fn=BDM-1-71347322.xml
+- 2026-12-01 【決標】逆洗過濾器配件一批：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261201&fn=BDM-1-71347326.xml
+- 2026-12-01 【決標】雲林區營業處115年重鹽塵害地區配電設備維護及汰換工程：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261201&fn=BDM-1-71347334.xml
+- 2026-12-01 【決標】電力通信處台北通信區115年度零星光纜維護積點工程：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261201&fn=BDM-1-71347372.xml
+- 2026-12-01 【決標】觀塘廠多功能簡報室與隔間裝修技術服務工作(第2次契約變更)：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261201&fn=BDM-1-71347375.xml
+- 2026-12-01 【決標】壓力開關一批：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261201&fn=BDM-1-71347387.xml
+- 2026-12-01 【決標】116年度裝卸、搬運（含工程料單處理）勞務性工作：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261201&fn=BDM-1-71347434.xml
 
 ## 相關網站
 - 補助王：https://www.subsidyking.tw/
